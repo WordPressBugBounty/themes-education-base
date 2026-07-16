@@ -38,18 +38,18 @@ if ( ! class_exists( 'Education_base_contact' ) ) {
             $page_id = absint( $instance[ 'page_id' ] );
             ?>
             <p>
-                <label for="<?php echo $this->get_field_id( 'unique_id' ); ?>"><?php _e( 'Section ID', 'education-base' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'unique_id' ); ?>" name="<?php echo $this->get_field_name( 'unique_id' ); ?>" type="text" value="<?php echo $unique_id; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>"><?php _e( 'Section ID', 'education-base' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'unique_id' ) ); ?>" type="text" value="<?php echo $unique_id; ?>" />
                 <br />
                 <small><?php _e('Enter a Unique Section ID. You can use this ID in Menu item for enabling One Page Menu.','education-base')?></small>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'title' ); ?>"><?php _e( 'Title', 'education-base' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'title' ); ?>" name="<?php echo $this->get_field_name( 'title' ); ?>" type="text" value="<?php echo $title; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>"><?php _e( 'Title', 'education-base' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'title' ) ); ?>" type="text" value="<?php echo $title; ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'shortcode' ); ?>"><?php _e( 'Enter Shortcode', 'education-base' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'shortcode' ); ?>" name="<?php echo $this->get_field_name( 'shortcode' ); ?>" type="text" value="<?php echo $shortcode; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'shortcode' ) ); ?>"><?php _e( 'Enter Shortcode', 'education-base' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'shortcode' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'shortcode' ) ); ?>" type="text" value="<?php echo $shortcode; ?>" />
                 <small>
                     <?php
                     printf( __( 'Download contact form 7 from %1$shere%2$s', 'education-base' ), "<a target='_blank' href='".esc_url( 'https://wordpress.org/plugins/contact-form-7/' )."''>","</a>" );
@@ -57,7 +57,7 @@ if ( ! class_exists( 'Education_base_contact' ) ) {
                 </small>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'page_id' ); ?>"><?php _e( 'Select Page For Contact', 'education-base' ); ?>:</label>
+                <label for="<?php echo esc_attr( $this->get_field_id( 'page_id' ) ); ?>"><?php _e( 'Select Page For Contact', 'education-base' ); ?>:</label>
                 <br />
                 <small><?php _e( 'Select page and its title and excerpt will display in the frontend. No need of subpages.', 'education-base' ); ?></small>
                 <?php
@@ -121,7 +121,7 @@ if ( ! class_exists( 'Education_base_contact' ) ) {
             $page_id = absint( $instance[ 'page_id' ] );
             echo $args['before_widget'];
             ?>
-            <section id="<?php echo $unique_id;?>" class="acme-widgets acme-contact">
+            <section id="<?php echo esc_attr( $unique_id ); ?>" class="acme-widgets acme-contact">
                 <div class="contact-form">
                     <div class="container">
                         <div class="row">
@@ -132,7 +132,7 @@ if ( ! class_exists( 'Education_base_contact' ) ) {
                                 echo '</div>';
                             }
                             ?>
-                            <div class="col-sm-6  <?php echo $animation1; ?>">
+                            <div class="col-sm-6  <?php echo esc_attr( $animation1 ); ?>">
                                 <?php echo do_shortcode( $shortcode ); ?>
                             </div>
                             <?php
@@ -149,7 +149,7 @@ if ( ! class_exists( 'Education_base_contact' ) ) {
                                 if ( $service_query->have_posts() ):
                                     while( $service_query->have_posts() ):$service_query->the_post();
                                         ?>
-                                        <div class="col-sm-6  <?php echo $animation2; ?>">
+                                        <div class="col-sm-6  <?php echo esc_attr( $animation2 ); ?>">
                                             <?php the_title( '<h2 class="entry-title">', '</h2>' ); ?>
                                             <div class="contact-page-content">
                                                 <?php

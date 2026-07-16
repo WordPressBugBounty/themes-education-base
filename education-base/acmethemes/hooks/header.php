@@ -212,7 +212,7 @@ if ( ! function_exists( 'education_base_header' ) ) :
 			$education_base_nav_class .= ' education-base-sticky';
 		}
 		?>
-		<div class="navbar at-navbar <?php echo $education_base_nav_class; ?>" id="navbar" role="navigation">
+		<div class="navbar at-navbar <?php echo esc_attr( $education_base_nav_class ); ?>" id="navbar" role="navigation">
 			<div class="container">
 				<div class="navbar-header">
 					<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse"><i class="fa fa-bars"></i></button>

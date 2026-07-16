@@ -30,7 +30,7 @@ $no_blog_image                        = '';
 		}
 		if ( 'post' === get_post_type() ) :
 			?>
-			<header class="entry-header <?php echo $no_blog_image; ?>">
+			<header class="entry-header <?php echo esc_attr( $no_blog_image ); ?>">
 				<div class="entry-meta">
 					<a href="<?php the_permalink(); ?>">
 						<span class="day-month">
@@ -62,7 +62,7 @@ $no_blog_image                        = '';
 			if ( ! empty( $education_base_blog_archive_read_more ) ) {
 				?>
 				<a class="btn btn-primary" href="<?php the_permalink(); ?> ">
-					<?php echo $education_base_blog_archive_read_more; ?>
+					<?php echo esc_html( $education_base_blog_archive_read_more ); ?>
 				</a>
 				<?php
 			}

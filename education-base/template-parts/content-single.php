@@ -22,7 +22,7 @@ $no_blog_image = '';
 			$no_blog_image = 'no-image';
 		endif;
 		?>
-		<header class="entry-header <?php echo $no_blog_image; ?>">
+		<header class="entry-header <?php echo esc_attr( $no_blog_image ); ?>">
 			<div class="entry-meta">
 				<span class="day-month">
 					<span class="day">

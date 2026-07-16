@@ -62,13 +62,13 @@ if ( ! class_exists( 'Education_Base_fdcolumn' ) ) {
             $image_align = absint( $instance[ 'image_align' ] );
             ?>
             <p>
-                <label for="<?php echo $this->get_field_id( 'unique_id' ); ?>"><?php _e( 'Section ID', 'education-base' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'unique_id' ); ?>" name="<?php echo $this->get_field_name( 'unique_id' ); ?>" type="text" value="<?php echo $unique_id; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>"><?php _e( 'Section ID', 'education-base' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'unique_id' ) ); ?>" type="text" value="<?php echo $unique_id; ?>" />
                 <br />
                 <small><?php _e('Enter a Unique Section ID. You can use this ID in Menu item for enabling One Page Menu.','education-base')?></small>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'page_id' ); ?>"><?php _e( 'Select Feature Page', 'education-base' ); ?>:</label>
+                <label for="<?php echo esc_attr( $this->get_field_id( 'page_id' ) ); ?>"><?php _e( 'Select Feature Page', 'education-base' ); ?>:</label>
                 <br />
                 <small><?php _e( 'Select a Page which have featured image and excerpts.', 'education-base' ); ?></small>
                 <?php
@@ -85,12 +85,12 @@ if ( ! class_exists( 'Education_Base_fdcolumn' ) ) {
                 ?>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'button_text' ); ?>"><?php _e( 'Button Text', 'education-base' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'button_text' ); ?>" name="<?php echo $this->get_field_name( 'button_text' ); ?>" type="text" value="<?php echo $button_text; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'button_text' ) ); ?>"><?php _e( 'Button Text', 'education-base' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'button_text' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'button_text' ) ); ?>" type="text" value="<?php echo esc_html( $button_text ); ?>" />
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'image_align' ); ?>"><?php _e( 'Image Align', 'education-base' ); ?>:</label>
-                <select class="widefat" id="<?php echo $this->get_field_id( 'image_align' ); ?>" name="<?php echo $this->get_field_name( 'image_align' ); ?>" >
+                <label for="<?php echo esc_attr( $this->get_field_id( 'image_align' ) ); ?>"><?php _e( 'Image Align', 'education-base' ); ?>:</label>
+                <select class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'image_align' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'image_align' ) ); ?>" >
                     <?php
                     $education_base_fd_image_aligns = education_base_fd_image_align();
                     foreach ( $education_base_fd_image_aligns as $key => $value ){
@@ -173,13 +173,13 @@ if ( ! class_exists( 'Education_Base_fdcolumn' ) ) {
                     while( $featured_page_query->have_posts() ):$featured_page_query->the_post();
                         $title = apply_filters( 'widget_title', esc_html( get_the_title()), $instance, $this->id_base );
                         ?>
-                        <section id="<?php echo $unique_id;?>" class="acme-widgets acme-featured-image <?php echo $alternate; ?>">
+                        <section id="<?php echo esc_attr( $unique_id ); ?>" class="acme-widgets acme-featured-image <?php echo esc_attr( $alternate ); ?>">
                             <div class="container">
                                 <div class="row">
-                                    <div class="col-image col-md-6 <?php echo $animation1; ?>">
+                                    <div class="col-image col-md-6 <?php echo esc_attr( $animation1 ); ?>">
                                         <?php the_post_thumbnail( 'large', array( 'class' => 'col-img' ) ); ?>
                                     </div>
-                                    <div class="col-md-6 <?php echo $animation2; ?>">
+                                    <div class="col-md-6 <?php echo esc_attr( $animation2 ); ?>">
                                         <div class="col-details">
                                             <div class="main-title init-animate slideInUp1">
                                                 <?php
@@ -198,7 +198,7 @@ if ( ! class_exists( 'Education_Base_fdcolumn' ) ) {
                                                     ?>
                                                     <div class="at-btn-wrap">
                                                         <a class="btn btn-primary" href="<?php the_permalink(); ?>">
-                                                            <?php echo $button_text; ?>
+                                                            <?php echo esc_html( $button_text ); ?>
                                                         </a>
                                                     </div>
                                                     <?php

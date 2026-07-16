@@ -25,7 +25,7 @@ global  $education_base_read_more_text;
             $no_blog_image = 'no-image';
         }
         ?>
-        <header class="entry-header <?php echo $no_blog_image; ?>">
+        <header class="entry-header <?php echo esc_attr( $no_blog_image ); ?>">
             <div class="entry-meta">
                 <a href="<?php the_permalink(); ?>">
                     <span class="day-month">

@@ -26,19 +26,19 @@ if ( ! function_exists( 'education_base_default_slider' ) ) :
 		?>
 		<div class="image-slider-wrapper home-fullscreen ">
 			<div class="acme-owl-carausel">
-				<div class="item" style="<?php echo $bg_image_style; ?>">
-					<div class="slider-content <?php echo $text_align; ?>">
+				<div class="item" style="<?php echo esc_attr( $bg_image_style ); ?>">
+					<div class="slider-content <?php echo esc_attr( $text_align ); ?>">
 						<div class="container">
-							<div class="banner-title <?php echo $animation1; ?>">
+							<div class="banner-title <?php echo esc_attr( $animation1 ); ?>">
 								<?php _e( 'Education Base', 'education-base' ); ?>
 							</div>
-							<div class="image-slider-caption <?php echo $animation2; ?>">
+							<div class="image-slider-caption <?php echo esc_attr( $animation2 ); ?>">
 								<?php _e( 'The modern Educational WordPress Theme', 'education-base' ); ?>
 							</div>
 							<?php
 							if ( ! empty( $education_base_slider_know_more_text ) ) {
 								?>
-								<a href="<?php the_permalink(); ?>" class="<?php echo $animation3; ?> btn btn-primary outline-outward banner-btn">
+								<a href="<?php the_permalink(); ?>" class="<?php echo esc_attr( $animation3 ); ?> btn btn-primary outline-outward banner-btn">
 									<?php echo esc_html( $education_base_slider_know_more_text ); ?>
 								</a>
 								<?php
@@ -123,7 +123,7 @@ if ( ! function_exists( 'education_base_feature_slider' ) ) :
 			/*The Loop*/
 			if ( $slider_query->have_posts() ) :
 				?>
-				<div class="image-slider-wrapper home-fullscreen <?php echo $education_base_fs_image_display_options; ?>">
+				<div class="image-slider-wrapper home-fullscreen <?php echo esc_attr( $education_base_fs_image_display_options ); ?>">
 					<div class="acme-owl-carausel">
 						<?php
 						$slider_index   = 1;
@@ -149,23 +149,23 @@ if ( ! function_exists( 'education_base_feature_slider' ) ) :
 								$bg_image_style = 'background-image:url(' . esc_url( $image_url[0] ) . ');background-repeat:no-repeat;background-size:cover;background-position:center;';
 							}
 							?>
-							<div class="item" style="<?php echo $bg_image_style; ?>">
+							<div class="item" style="<?php echo esc_attr( $bg_image_style ); ?>">
 								<?php
 								if ( 'responsive-img' == $education_base_fs_image_display_options ) {
 									echo '<img src="' . esc_url( $image_url[0] ) . '"/>';
 								}
 								if ( 1 != $education_base_feature_slider_image_only ) {
 									?>
-									<div class="slider-content <?php echo $text_align; ?>">
+									<div class="slider-content <?php echo esc_attr( $text_align ); ?>">
 										<div class="container">
-											<div class="banner-title <?php echo $animation1; ?>"><?php the_title(); ?></div>
-											<div class="image-slider-caption <?php echo $animation2; ?>">
+											<div class="banner-title <?php echo esc_attr( $animation1 ); ?>"><?php the_title(); ?></div>
+											<div class="image-slider-caption <?php echo esc_attr( $animation2 ); ?>">
 												<?php the_excerpt(); ?>
 											</div>
 											<?php
 											if ( ! empty( $education_base_slider_know_more_text ) ) {
 												?>
-												<a href="<?php the_permalink(); ?>" class="<?php echo $animation3; ?> btn btn-primary outline-outward banner-btn">
+												<a href="<?php the_permalink(); ?>" class="<?php echo esc_attr( $animation3 ); ?> btn btn-primary outline-outward banner-btn">
 													<?php echo esc_html( $education_base_slider_know_more_text ); ?>
 												</a>
 												<?php

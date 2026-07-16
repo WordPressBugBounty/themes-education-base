@@ -129,14 +129,14 @@ if ( ! class_exists( 'Education_base_course' ) ) {
             $read_more_text = esc_attr( $instance[ 'read_more_text' ] );
             ?>
             <p>
-                <label for="<?php echo $this->get_field_id( 'unique_id' ); ?>"><?php _e( 'Section ID', 'education-base' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'unique_id' ); ?>" name="<?php echo $this->get_field_name( 'unique_id' ); ?>" type="text" value="<?php echo $unique_id; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>"><?php _e( 'Section ID', 'education-base' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'unique_id' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'unique_id' ) ); ?>" type="text" value="<?php echo $unique_id; ?>" />
                 <br />
                 <small><?php _e('Enter a Unique Section ID. You can use this ID in Menu item for enabling One Page Menu.','education-base')?></small>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'title' ); ?>"><?php _e( 'Title', 'education-base' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'title' ); ?>" name="<?php echo $this->get_field_name( 'title' ); ?>" type="text" value="<?php echo $title; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>"><?php _e( 'Title', 'education-base' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'title' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'title' ) ); ?>" type="text" value="<?php echo $title; ?>" />
             </p>
 
             <!--updated code-->
@@ -144,7 +144,7 @@ if ( ! class_exists( 'Education_base_course' ) ) {
 	        if( $page_id != 0 ) {
 	            ?>
                 <p>
-                    <label for="<?php echo $this->get_field_id( 'page_id' ); ?>"><?php _e( 'Select Parent Page For Course', 'education-base' ); ?>:</label>
+                    <label for="<?php echo esc_attr( $this->get_field_id( 'page_id' ) ); ?>"><?php _e( 'Select Parent Page For Course', 'education-base' ); ?>:</label>
                     <br />
                     <small><?php _e( 'Select parent page and its subpages will display in the frontend. If pages does not have any subpages, then selected single page will display', 'education-base' ); ?></small>
 			        <?php
@@ -161,8 +161,8 @@ if ( ! class_exists( 'Education_base_course' ) ) {
 			        ?>
                 </p>
                 <p>
-                    <label for="<?php echo $this->get_field_id( 'post_number' ); ?>"><?php _e( 'Post Number', 'education-base' ); ?>:</label>
-                    <input class="widefat" id="<?php echo $this->get_field_id( 'post_number' ); ?>" name="<?php echo $this->get_field_name( 'post_number' ); ?>" type="number" value="<?php echo $post_number; ?>" />
+                    <label for="<?php echo esc_attr( $this->get_field_id( 'post_number' ) ); ?>"><?php _e( 'Post Number', 'education-base' ); ?>:</label>
+                    <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'post_number' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'post_number' ) ); ?>" type="number" value="<?php echo $post_number; ?>" />
                 </p>
                 <?php
             }
@@ -265,8 +265,8 @@ if ( ! class_exists( 'Education_base_course' ) ) {
             <!--updated code-->
 
             <p>
-                <label for="<?php echo $this->get_field_id( 'column_number' ); ?>"><?php _e( 'Column Number', 'education-base' ); ?>:</label>
-                <select class="widefat" id="<?php echo $this->get_field_id( 'column_number' ); ?>" name="<?php echo $this->get_field_name( 'column_number' ); ?>" >
+                <label for="<?php echo esc_attr( $this->get_field_id( 'column_number' ) ); ?>"><?php _e( 'Column Number', 'education-base' ); ?>:</label>
+                <select class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'column_number' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'column_number' ) ); ?>" >
                     <?php
                     $education_base_course_column_numbers = education_base_course_column_number();
                     foreach ( $education_base_course_column_numbers as $key => $value ){
@@ -278,8 +278,8 @@ if ( ! class_exists( 'Education_base_course' ) ) {
                 </select>
             </p>
             <p>
-                <label for="<?php echo $this->get_field_id( 'read_more_text' ); ?>"><?php _e( 'Read More Text', 'education-base' ); ?>:</label>
-                <input class="widefat" id="<?php echo $this->get_field_id( 'read_more_text' ); ?>" name="<?php echo $this->get_field_name( 'read_more_text' ); ?>" type="text" value="<?php echo $read_more_text; ?>" />
+                <label for="<?php echo esc_attr( $this->get_field_id( 'read_more_text' ) ); ?>"><?php _e( 'Read More Text', 'education-base' ); ?>:</label>
+                <input class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'read_more_text' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'read_more_text' ) ); ?>" type="text" value="<?php echo esc_attr( $read_more_text ); ?>" />
             </p>
             <?php
         }
@@ -357,7 +357,7 @@ if ( ! class_exists( 'Education_base_course' ) ) {
 
             echo $args['before_widget'];
             ?>
-            <section id="<?php echo $unique_id;?>" class="acme-widgets popular-course">
+            <section id="<?php echo esc_attr( $unique_id ); ?>" class="acme-widgets popular-course">
                 <div class="container">
                     <div class="main-title <?php echo esc_attr( $init_animate_title ); ?>">
                         <?php
@@ -427,7 +427,7 @@ if ( ! class_exists( 'Education_base_course' ) ) {
                                         $init_animate_content .= " col-sm-12 col-md-3";
                                     }
                                     ?>
-                                    <div class="course-item-wrapper <?php echo $init_animate_content; ?>">
+                                    <div class="course-item-wrapper <?php echo esc_attr( $init_animate_content ); ?>">
                                         <?php get_template_part( 'template-parts/content', 'course' );?>
                                     </div>
                                     <?php
