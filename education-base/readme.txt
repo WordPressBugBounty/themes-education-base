@@ -4,8 +4,8 @@ Contributors: acmethemes
 Tags: blog, e-commerce, education, one-column, two-columns, three-columns, four-columns, left-sidebar, right-sidebar, custom-background, custom-colors, custom-header, custom-menu, custom-logo, editor-style, featured-images, flexible-header, footer-widgets, full-width-template, rtl-language-support, sticky-post, theme-options, threaded-comments, translation-ready, wide-blocks
 Requires at least: 6.6
 Requires PHP: 7.4
-Tested up to: 7.0
-Stable tag: 4.0.0
+Tested up to: 7.2
+Stable tag: 4.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,12 +52,13 @@ Education Base bundles the following third-party resources:
 
 == Screenshots ==
 
-- https://pixabay.com/en/read-book-girl-study-learn-sofa-515531/ - License CC0 Public Domain
-- university.jpg :  https://pixabay.com/en/universit%C3%A4tsklinikum-ulm-1366020/ - License CC0 Public Domain
 - no-image-340-240.png : Self Created - License CC0 Public Domain
 
 
-== Change log ==
+== Changelog ==
+
+= 4.0.1 - Dec 09 2026 =
+* Updated: WordPress 7.2 compatibility
 
 = 4.0.0 - Jul 14 2026 =
 * Updated: WordPress 7.0 compatibility

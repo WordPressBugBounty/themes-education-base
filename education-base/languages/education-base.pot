@@ -2,20 +2,20 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Education Base 4.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/education-base\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-07-16T12:28:36+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-10T15:55:27+00:00\n"
+"Project-Id-Version: Education Base 4.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/education-base\n"
 "X-Domain: education-base\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Theme Name of the theme
-#: style.css
+#: style.css:2
 #: acmethemes/admin-notice/class-admin-notice-handler.php:182
 #: acmethemes/at-theme-info/class-at-theme-info.php:1313
 #: acmethemes/hooks/slider-selection.php:33
@@ -23,22 +23,22 @@ msgid "Education Base"
 msgstr ""
 
 #. Theme URI of the theme
-#: style.css
+#: style.css:12
 msgid "https://www.acmethemes.com/themes/education-base/"
 msgstr ""
 
 #. Description of the theme
-#: style.css
+#: style.css:4
 msgid "Education Base is an attractive, modern, easy to use and responsive WordPress education theme with colourful design and stunning flexibility. This theme is capable of tackling the overall needs of all educational institute websites including universities, colleges, schools and others.  Education Base can be also used for business and corporate websites or one-page sites. The advanced theme options and available various widgets with drag and drop features will help to customize your site as you need.  Some of the available options are awesome slider section, header options, footer options, layout design options, advanced colour options, widget options, custom copyright options, integrated social icons, notice bar options and lots of other available options will allow you to create unique website as you want. This theme will help you to create a very high-quality educational website easily with no time at all.  Support Forum: http://www.acmethemes.com/supports/, Docs: http://www.doc.acmethemes.com/education-base/, Demo: http://www.demo.acmethemes.com/education-base/"
 msgstr ""
 
 #. Author of the theme
-#: style.css
+#: style.css:3
 msgid "acmethemes"
 msgstr ""
 
 #. Author URI of the theme
-#: style.css
+#: style.css:13
 msgid "https://www.acmethemes.com/"
 msgstr ""
 
@@ -1898,13 +1898,11 @@ msgstr ""
 msgid "%1$s installed and activated successfully."
 msgstr ""
 
-#. translators: 1: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3501
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3509
 msgid "Show Details"
 msgstr ""
 
-#. translators: 1: plugin name.
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3501
 #: acmethemes/library/tgm/class-tgm-plugin-activation.php:3509
 msgid "Hide Details"
